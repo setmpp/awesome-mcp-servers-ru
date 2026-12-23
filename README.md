@@ -92,6 +92,7 @@ MCP — это **стандартизированный способ**, кото
 
 - **pylance-mcp** — type checking, refactoring, syntax errors для Python.
 - **context7** — актуальная документация по библиотекам и фреймворкам.
+- **mikrotik-mcp** — диагностика WireGuard и OpenVPN на MikroTik RouterOS, история состояния интерфейсов и заметки по устройствам. [GitHub](https://github.com/mikrotik-mcp/mikrotik-mcp)
 - **sentry-mcp** — issues и performance из Sentry.
 - **sqlite-mcp** — для отладки локальных БД.
 
